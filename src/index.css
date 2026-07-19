@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "Lora", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom Zen/Yoga color palette */
+  --color-sage-50: #f4f6f4;
+  --color-sage-100: #e7ece7;
+  --color-sage-200: #ced9ce;
+  --color-sage-300: #abbfb0;
+  --color-sage-600: #5d7a66;
+  --color-sage-700: #4b6252;
+  --color-sage-800: #3f5145;
+  --color-sage-900: #35433a;
+
+  --color-sand-50: #faf8f5;
+  --color-sand-100: #f4eee5;
+  --color-sand-200: #e8dbcb;
+  --color-sand-300: #d6beaa;
+  --color-sand-700: #8c6a5c;
+  --color-sand-800: #735348;
+}
+
+/* Base style refinements */
+body {
+  background-color: var(--color-sand-50);
+  color: #2c322e;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom styles for editorial layouts */
+.zen-heading {
+  font-family: var(--font-serif);
+  letter-spacing: -0.02em;
+}
+
+/* Custom scrollbar to keep layout clean and minimal */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-sage-200);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-sage-300);
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(0.98); }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Yoga Props MCP Agent",
+  "description": "瑜伽辅具 MCP 智能体比较与测评系统 - 支持家庭女性瑜伽道具测评、比对以及AI生成的个性化锻炼建议方案",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
